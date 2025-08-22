@@ -1,0 +1,9 @@
+tkinter  
+Pillow==11.3.0  
+pygame==2.6.1  
+
+# Packaging
+pyinstaller>=5.0  
+
+# Utilities
+numpy>=1.25.0     
